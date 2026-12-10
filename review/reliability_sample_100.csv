@@ -1,0 +1,101 @@
+n,record,openalex_id,title,second_reader,first_reader_final
+1,2,https://openalex.org/W4393177810,Defending Against Indirect Prompt Injection Attacks With Spotlighting,1,1
+2,9,https://openalex.org/W4416037087,WebInject: Prompt Injection Attack to Web Agents,1,1
+3,11,https://openalex.org/W7117538756,Defending Against Prompt Injection With a Few DefensiveTokens,1,1
+4,25,https://openalex.org/W4411779483,Prompt Injection Detection in LLM Integrated Applications,1,1
+5,33,https://openalex.org/W4411119880,Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents,1,1
+6,50,https://openalex.org/W4408836127,Systematically Analysing Prompt Injection Vulnerabilities in Diverse LLM Architectures,1,1
+7,78,https://openalex.org/W4415971916,Simulation of prompt injection attacks on generative pre-trained transformers models,1,1
+8,82,https://openalex.org/W7239459978,Understanding and Defending Against Resume-Based Prompt Injections in HR AI,1,1
+9,91,https://openalex.org/W4415018074,Detection Method for Prompt Injection by Integrating Pre-trained Model and Heuristic Feature Engineering,1,1
+10,92,https://openalex.org/W7127370637,"Adversial Prompt Injection in Large Language Models: Taxonomy, Exploits, and Mitigation Frameworks",1,1
+11,100,https://openalex.org/W7130603333,Image-based Prompt Injection: Hijacking Multimodal LLMs through Visually Embedded Adversarial Instructions,1,1
+12,105,https://openalex.org/W4410140047,MalPID: Malicious Prompt Injection Detection Dataset for Large Language Model based Applications,1,1
+13,113,https://openalex.org/W4412525214,Advances in AI-Driven Cybersecurity: Tackling Prompt Injection Attacks through Adversarial Learning,1,1
+14,119,https://openalex.org/W7130550395,A Real-Time Framework for Prompt Injection Attacks Detection on Cloud-Hosted Large Language Models,1,1
+15,121,https://openalex.org/W4404788653,Lightweight and Efficient Multimodal Prompt Injection Network for Scene Parsing of Remote Sensing Scene Images,0,0
+16,124,https://openalex.org/W4399801327,Strengthening LLM Trust Boundaries: A Survey of Prompt Injection Attacks Surender Suresh Kumar Dr. M.L. Cummings Dr. Alexander Stimpson,1,1
+17,132,https://openalex.org/W4404915575,Data Breach Prevention in AI Systems: Employing Event-Driven Architecture to Combat Prompt Injection Attacks in Chatbots,1,1
+18,144,https://openalex.org/W4399268724,LLM Controls Execution Flow Hijacking,1,1
+19,145,https://openalex.org/W4416037305,EMNLP: Educator-role Moral and Normative Large Language Models Profiling,1,0
+20,153,https://openalex.org/W4404978487,Understanding Gender and Ethnicity Bias in Large Language Models,0,0
+21,204,https://openalex.org/W4411896087,Vulnerabilities and Defenses: A Monograph on Comprehensive Analysis of Security Attacks on Large Language Models,1,1
+22,207,https://openalex.org/W7137814996,Role-Aware Language Models for Secure and Contextualized Access Control in Organizations,1,1
+23,215,https://openalex.org/W7134894473,EmpathAI: A Trustworthy and Secure Conversational Agent for Mental Healthcare,1,0
+24,222,https://openalex.org/W4403214954,"Adversarial Attacks on Large Language Models (LLMs) in Cybersecurity Applications: Detection, Mitigation, and Resilience Enhancement",1,1
+25,228,https://openalex.org/W4403564329,Instructional Segment Embedding: Improving LLM Safety with Instruction Hierarchy,1,1
+26,229,https://openalex.org/W4403675784,Exploring the Essence of Prompt Tone: A Comparative Study of Large Language Model Security,1,1
+27,234,https://openalex.org/W7125013949,Data Privacy and Security in Large Language Models for Medical Fields,0,0
+28,238,https://openalex.org/W4404171954,Having Faith in the System: How Can We Trust the AI?,1,0
+29,245,https://openalex.org/W4409200564,Instruction-driven fusion of Infrared–visible images: Tailoring for diverse downstream tasks,0,0
+30,248,https://openalex.org/W4411213025,"Adversarial Landscapes: A Comprehensive Analysis of Vulnerabilities, Attacks, and Red Teaming in Machine Learning and Large Language Models",1,1
+31,254,https://openalex.org/W4408500045,Key Security Risks in Prompt Engineering,1,0
+32,257,https://openalex.org/W4408352082,Multimodal and Multiple Prompts for Biology,0,0
+33,261,https://openalex.org/W4412703952,LLMAppHub: A Large Collection of LLM-based Applications for the Research Community,1,0
+34,264,https://openalex.org/W4402208603,Mastering Prompt Engineering: Optimizing Interaction with Generative AI Agents,0,0
+35,266,https://openalex.org/W4414688275,AgentSight: System-Level Observability for AI Agents Using eBPF,1,0
+36,275,https://openalex.org/W4401996946,Filter for confidential information,1,1
+37,285,https://openalex.org/W4417494629,Threats and Defenses for Large Language Models: A Survey,1,1
+38,294,https://openalex.org/W4409679416,Generative AI and Cybersecurity,1,0
+39,299,https://openalex.org/W4406363368,Generative Artificial Intelligence and Cybersecurity Risks: Implications for Healthcare Security Based on Real-life Incidents,1,1
+40,301,https://openalex.org/W7130553610,Enhancing AI Security through CIA+,1,0
+41,315,https://openalex.org/W4409865407,Balancing Innovation and Privacy: A Red Teaming Approach to Evaluating Phone-Based Large Language Models under AI Privacy Regulations,1,1
+42,316,https://openalex.org/W4412509650,PIDRCMPP: Rapid Multi-Strategy Hierarchical Jailbreak Attacks on LLMs,1,1
+43,321,https://openalex.org/W4402339891,Homeopathic Poisoning of RAG Systems,1,1
+44,327,https://openalex.org/W4403278985,A Framework for Security Testing of Large Language Models,1,0
+45,339,https://openalex.org/W7218538900,Design and Development of a Contextual Search System for Qur’anic Text Based on Large Language Models (LLMs) or Artificial Intelligence (AI),1,0
+46,348,https://openalex.org/W7131064258,"Prompt Engineering for Large Language Models: Zero-shot, Few-shot, and Beyond",1,0
+47,354,https://openalex.org/W4417246607,Evaluating lab assistant chatbot on student learning and behaviors in a programming short course,1,0
+48,356,https://openalex.org/W4415313218,Dual-perception prompt learning: Illumination-adaptive and semantic-aware guidance for backlit image enhancement,0,0
+49,365,https://openalex.org/W4406292872,Securing Retrieval-Augmented Generation Pipelines: A Comprehensive Framework,1,1
+50,368,https://openalex.org/W4417132822,A Secure and Effective Framework for Key Concept Mining from Educational Content Using Large Language Models,1,0
+51,372,https://openalex.org/W4410630753,Ghosts in the Markup: Techniques to Fight Large Language Model-Powered Web Scrapers,0,0
+52,377,https://openalex.org/W7134237633,Operationalizing Artificial Intelligence Security in the Cloud: A Practical Integration framework for Enterprise Risk Management,1,0
+53,385,https://openalex.org/W4409573771,Sentiment Analysis Through Prompt Engineering with GPT-4 on the SmSA IndoNLU Dataset,0,0
+54,392,https://openalex.org/W4416415469,Securing the LLM Backend: Mitigating Emerging Threats and Ensuring Data Privacy for AI-Powered Financial Applications on AWS,1,0
+55,406,https://openalex.org/W7222961356,"Trust Boundaries in the Model Context Protocol: Tool Poisoning, Server Impersonation, and Mitigations",1,1
+56,407,https://openalex.org/W4410907502,Safety at Scale: A Comprehensive Survey of Large Model Safety,1,1
+57,408,https://openalex.org/W7125949702,Security and Privacy Threats in AI-Driven Education Systems: A Narrative literature review,1,0
+58,411,https://openalex.org/W4415366761,Red Teaming LLMs: A Stackelberg Game Approach to AI Safety,1,1
+59,413,https://openalex.org/W7217990138,Secure Enterprise Cybersecurity through Generative AI and Cloud- Native Architecture for Threat Intelligence,0,0
+60,423,https://openalex.org/W7156048094,RISKS AND PROSPECTS OF ARTIFICIAL INTELLIGENCE USE IN THE PUBLIC SERVICE DELIVERY SYSTEM IN UKRAINE DURING MARTIAL LAW,0,0
+61,430,https://openalex.org/W4414344768,Red Teaming AI Systems for Security Validation,1,1
+62,432,https://openalex.org/W4414491104,AI Act Compliance Within the MyHealth@EU Framework: Tutorial,0,0
+63,435,https://openalex.org/W4415828382,Exploring knowledge poisoning attacks to retrieval-augmented generation,1,1
+64,439,https://openalex.org/W4416034722,RevPRAG: Revealing Poisoning Attacks in Retrieval-Augmented Generation through LLM Activation Analysis,1,1
+65,443,https://openalex.org/W4412887902,TechniqueRAG: Retrieval Augmented Generation for Adversarial Technique Annotation in Cyber Threat Intelligence Text,0,0
+66,451,https://openalex.org/W7238683616,PoisonedEye: Knowledge Poisoning Attack on Retrieval-Augmented Generation based Large Vision-Language Models,1,1
+67,460,https://openalex.org/W4400577014,Manipulating Prompts and Retrieval-Augmented Generation for LLM Service Providers,1,1
+68,467,https://openalex.org/W7213899828,GovernedRAG: Risk-Adaptive Retrieval-Augmented Generation for Enterprise Compliance Decision Support,1,0
+69,468,https://openalex.org/W4409657405,Decoupling Knowledge and Context: An Efficient and Effective Retrieval Augmented Generation Framework via Cross Attention,0,0
+70,469,https://openalex.org/W4412376959,PR-Attack: Coordinated Prompt-RAG Attacks on Retrieval-Augmented Generation in Large Language Models via Bilevel Optimization,1,1
+71,472,https://openalex.org/W4412452924,GeoGraphRAG: A graph-based retrieval-augmented generation approach for empowering large language models in automated geospatial modeling,0,0
+72,480,https://openalex.org/W4412888701,Corpus Poisoning via Approximate Greedy Gradient Descent,1,1
+73,481,https://openalex.org/W4400484832,Human-Imperceptible Retrieval Poisoning Attacks in LLM-Powered Applications,1,1
+74,490,https://openalex.org/W4412944635,Safeguarding RAG Pipelines with GMTP: A Gradient-based Masked Token Probability Method for Poisoned Document Detection,1,1
+75,493,https://openalex.org/W4404782216,Synthetic Knowledge Ingestion: Towards Knowledge Refinement and Injection for Enhancing Large Language Models,0,0
+76,501,https://openalex.org/W4415845540,Foundation Models in PyTorch: Retrieval-Augmented Fine-Tuning with Safety Guardrail,1,0
+77,502,https://openalex.org/W4416549271,ImportSnare: Directed 'Code Manual' Hijacking in Retrieval-Augmented Code Generation,1,1
+78,510,https://openalex.org/W4408353193,Supervisor Alignment Framework: Enhancing LLM Alignment with Query-Ignoring Strategy and Multi-Agent Interaction,1,1
+79,513,https://openalex.org/W7127447231,Phishing Website Detection via Multimodal Learning and Retrieval-Augmented Reasoning,0,0
+80,514,https://openalex.org/W4417062422,Promises and Pitfalls of Large Language Models use to interpret Healthcare Guidelines,0,0
+81,518,https://openalex.org/W4412125826,The Evolution of Search Engines: From Keyword Matching to AI-Powered Understandin,0,0
+82,524,https://openalex.org/W4415003882,Enhancing Medical Lung X-Ray Diagnosis Through Multi-Agent Vision-Language Model Collaboration,0,0
+83,525,https://openalex.org/W7215764691,Navigating AI Security Challenges Across Industries: Best Practices for Secure Adoption of Generative and Agentic AI Systems,1,1
+84,527,https://openalex.org/W7104433287,Clinical Text Augmentation and Generation Using RAG for Large Language Models,0,0
+85,530,https://openalex.org/W4412889043,Language Model Re-rankers are Fooled by Lexical Similarities,0,0
+86,535,https://openalex.org/W4412945457,S-RAG: A Novel Audit Framework for Detecting Unauthorized Use of Personal Data in RAG Systems,1,0
+87,537,https://openalex.org/W7135144826,Leveraging Large Language Models for Malicious Packet Generation in Simulated V2X Frameworks,0,0
+88,545,https://openalex.org/W4404354531,RuAG: Learned-rule-augmented Generation for Large Language Models,0,0
+89,550,https://openalex.org/W4411457420,Malgta: large language model-based guided malware tactical analysis,0,0
+90,560,https://openalex.org/W4415800720,Molecule Generation with Fragment Retrieval Augmentation,0,0
+91,561,https://openalex.org/W7107967794,Automated vehicle fault diagnosis and report generation using hybrid machine learning with multi-step RAG approach,0,0
+92,569,https://openalex.org/W4405270679,Talk to Your Brain: Artificial Personalized Intelligence for Emotionally Adaptive AI Interactions,0,0
+93,571,https://openalex.org/W4411108312,A review on synergizing knowledge graphs and large language models,0,0
+94,575,https://openalex.org/W4416259018,RAG-Driven Cybersecurity Intelligence: Leveraging Semantic Search for Improved Threat Detection,0,0
+95,579,https://openalex.org/W4412406552,Expressing Educational Content with Extensive Language Models: A Question of Context,0,0
+96,583,https://openalex.org/W4413087781,A Multi-Agent and GraphRAG-Based Framework for Operation and Management Decision-Making in Hydraulic Projects,0,0
+97,586,https://openalex.org/W4407174849,Boosting GPT models for genomics analysis: generating trusted genetic variant annotations and interpretations through RAG and Fine-tuning,0,0
+98,589,https://openalex.org/W4410122843,Generative AI in Judiciary: Enhancing Accuracy and Preventing Manipulation with TGAT,0,0
+99,592,https://openalex.org/W4415777323,Realizing the Need for Agentic AI for Subsurface Data and Workflows,0,0
+100,595,https://openalex.org/W4402998139,Research on the Adaptability of Generative Algorithm in Generative Landscape Design,0,0

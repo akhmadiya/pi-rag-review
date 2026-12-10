@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-10",
+ "crossref_matching_records": 109,
+ "not_in_openalex": [
+  {
+   "doi": "10.36227/techrxiv.176551675.52333626/v1",
+   "type": "posted-content",
+   "title": "When Generative AI Prompts Bite Back: Investigating Different Types of Prompt Injection Attacks on Large Language Models (LLMs) and Their Prevention Methods"
+  },
+  {
+   "doi": "10.2139/ssrn.5284059",
+   "type": "posted-content",
+   "title": "Manipulating Medical Advice Through Stealth Prompt Injection in Large Language Models: An Experimental Study on Vulnerabilities and Patient Safety Risks"
+  },
+  {
+   "doi": "10.20944/preprints202511.0088.v1",
+   "type": "posted-content",
+   "title": "Prompt Injection Attacks in Large Language Models and AI Agent Systems: A Comprehensive Review of Vulnerabilities, Attack Vectors, and Defense Mechanisms"
+  },
+  {
+   "doi": "10.1101/2025.07.16.25331645",
+   "type": "posted-content",
+   "title": "Prompt injection attacks on vision-language models for surgical decision support"
+  },
+  {
+   "doi": "10.2139/ssrn.5669662",
+   "type": "posted-content",
+   "title": "Feedback-Guided Prompt Injection Defense in Retrieval-Augmented Text-to-Cypher Generation"
+  },
+  {
+   "doi": "10.2139/ssrn.5412645",
+   "type": "posted-content",
+   "title": "Feedback-Guided Prompt Injection Defense in Retrieval-Augmented Text-to-Cypher Generation"
+  },
+  {
+   "doi": "10.1101/2024.12.11.24318840",
+   "type": "posted-content",
+   "title": "A pen mark is all you need - Incidental prompt injection attacks on Vision Language Models in real-life histopathology"
+  },
+  {
+   "doi": "10.2139/ssrn.5460154",
+   "type": "posted-content",
+   "title": "Mitigating AI LLM Prompt Injection, Hallucination, and Security Risks using Semantically Encoded Compiler Stage Watermarks"
+  }
+ ]
+}

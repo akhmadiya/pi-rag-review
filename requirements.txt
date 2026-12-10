@@ -1,0 +1,10 @@
+# Versions used for the CPU runs (Python 3.13). The Colab notebooks install transformers, accelerate and bitsandbytes themselves.
+torch==2.15.0
+transformers==5.27.0
+sentence-transformers==6.3.0
+scikit-learn==1.10.0
+scipy==1.18.1
+numpy==2.5.3
+pandas==3.0.5
+huggingface_hub==2.6.0
+openpyxl
