@@ -1,7 +1,7 @@
 # Prompt injection in retrieval-augmented generation: review data and defense evaluation
 
-Supplementary material for the paper *Prompt Injection in Retrieval-Augmented Generation: A Systematic Review and an
-Empirical Evaluation of Existing Defenses* (IEEE Digital Generation 2027). It holds the data behind the review and the code, data splits and
+Supplementary material for the paper *Prompt Injection Attacks in Retrieval-Augmented Generation Systems: A Systematic Review of Attack Vectors and
+Defense Mechanisms with an Empirical Evaluation* (IEEE Digital Generation 2027). It holds the data behind the review and the code, data splits and
 raw model outputs behind the experiment.
 
 ## Contents
